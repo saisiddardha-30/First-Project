@@ -1,3 +1,3 @@
 a=10
-b=200
-print( a+ b)
+b=20
+print(a + b)
